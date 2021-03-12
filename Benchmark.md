@@ -119,3 +119,47 @@ mean                 43.38 s    (41.93 s .. 44.98 s)
 std dev              1.924 s    (947.9 ms .. 2.600 s)
 variance introduced by outliers: 19% (moderately inflated)
 ```
+
+### After limiting search width
+
+```
+benchmarking search opening/ɑ-β: depth 1
+time                 36.07 ms   (35.64 ms .. 36.75 ms)
+                     0.999 R²   (0.998 R² .. 1.000 R²)
+mean                 35.99 ms   (35.80 ms .. 36.29 ms)
+std dev              507.2 μs   (342.2 μs .. 728.2 μs)
+
+benchmarking search opening/ɑ-β: depth 2
+time                 443.7 ms   (439.9 ms .. 448.4 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 447.2 ms   (445.5 ms .. 449.9 ms)
+std dev              2.588 ms   (445.6 μs .. 3.391 ms)
+variance introduced by outliers: 19% (moderately inflated)
+
+benchmarking search opening/ɑ-β: depth 3
+time                 23.30 s    (NaN s .. 25.47 s)
+                     0.999 R²   (0.995 R² .. 1.000 R²)
+mean                 23.26 s    (23.05 s .. 23.66 s)
+std dev              401.8 ms   (318.5 μs .. 465.4 ms)
+variance introduced by outliers: 19% (moderately inflated)
+
+benchmarking search end-game/ɑ-β: depth 1
+time                 36.00 ms   (35.63 ms .. 36.41 ms)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 35.57 ms   (35.35 ms .. 35.81 ms)
+std dev              465.5 μs   (363.5 μs .. 623.2 μs)
+
+benchmarking search end-game/ɑ-β: depth 2
+time                 435.6 ms   (427.7 ms .. 443.5 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 446.8 ms   (441.3 ms .. 453.2 ms)
+std dev              7.418 ms   (364.4 μs .. 9.236 ms)
+variance introduced by outliers: 19% (moderately inflated)
+
+benchmarking search end-game/ɑ-β: depth 3
+time                 24.05 s    (22.99 s .. 26.20 s)
+                     0.999 R²   (NaN R² .. 1.000 R²)
+mean                 23.27 s    (23.05 s .. 23.68 s)
+std dev              401.9 ms   (10.29 ms .. 484.2 ms)
+variance introduced by outliers: 19% (moderately inflated)
+```
