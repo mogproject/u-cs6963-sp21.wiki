@@ -74,3 +74,48 @@ mean                 51.19 s    (50.71 s .. 52.05 s)
 std dev              830.1 ms   (61.88 ms .. 1.052 s)
 variance introduced by outliers: 19% (moderately inflated)
 ```
+
+### After refactoring `GameState#makeNextLevelMap()`
+
+```
+$ stack run bench -- --output log/bench.html
+benchmarking search opening/ɑ-β: depth 1
+time                 36.92 ms   (36.36 ms .. 37.43 ms)
+                     0.999 R²   (0.999 R² .. 1.000 R²)
+mean                 36.26 ms   (36.07 ms .. 36.52 ms)
+std dev              468.2 μs   (330.5 μs .. 701.5 μs)
+
+benchmarking search opening/ɑ-β: depth 2
+time                 1.818 s    (1.805 s .. 1.831 s)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 1.817 s    (1.816 s .. 1.819 s)
+std dev              2.323 ms   (271.6 μs .. 3.059 ms)
+variance introduced by outliers: 19% (moderately inflated)
+
+benchmarking search opening/ɑ-β: depth 3
+time                 40.51 s    (38.13 s .. 42.45 s)
+                     0.999 R²   (0.999 R² .. 1.000 R²)
+mean                 38.79 s    (38.13 s .. 39.46 s)
+std dev              846.0 ms   (453.5 ms .. 1.018 s)
+variance introduced by outliers: 19% (moderately inflated)
+
+benchmarking search end-game/ɑ-β: depth 1
+time                 37.38 ms   (36.91 ms .. 38.11 ms)
+                     0.999 R²   (0.999 R² .. 1.000 R²)
+mean                 38.62 ms   (38.18 ms .. 39.22 ms)
+std dev              1.034 ms   (586.6 μs .. 1.403 ms)
+
+benchmarking search end-game/ɑ-β: depth 2
+time                 2.028 s    (742.3 ms .. 3.057 s)
+                     0.956 R²   (NaN R² .. 1.000 R²)
+mean                 2.007 s    (1.903 s .. 2.204 s)
+std dev              195.0 ms   (5.798 ms .. 231.3 ms)
+variance introduced by outliers: 22% (moderately inflated)
+
+benchmarking search end-game/ɑ-β: depth 3
+time                 41.15 s    (32.28 s .. 47.68 s)
+                     0.995 R²   (0.982 R² .. 1.000 R²)
+mean                 43.38 s    (41.93 s .. 44.98 s)
+std dev              1.924 s    (947.9 ms .. 2.600 s)
+variance introduced by outliers: 19% (moderately inflated)
+```
