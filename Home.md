@@ -6,7 +6,7 @@ Version: 2021-03-18 (12,668,728 bytes)
 
 https://raw.githubusercontent.com/wiki/mogproject/u-cs6963-sp21/releases/linux/yo-2021-03-18
 
-### Instruction
+### Setup Instructions
 
 On a CADE machine:
 
