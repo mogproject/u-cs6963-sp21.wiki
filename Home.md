@@ -22,3 +22,5 @@ Usage: yo-2021-03-18 [--seed <seed>] [--timeout <timeout>] [--depth <depth>]
   timeout : timeout for each move in seconds (default:10)
   depth   : maximum search depth (default:None)
 ```
+
+Note: The actual default timeout is 30 seconds. The usage is a lie.
